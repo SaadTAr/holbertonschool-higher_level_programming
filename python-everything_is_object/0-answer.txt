@@ -1,1 +1,1 @@
-nano 0-answer.txt
+type
