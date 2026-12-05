@@ -2,7 +2,6 @@
 """Defines the City class."""
 
 from sqlalchemy import Column, ForeignKey, Integer, String
-from sqlalchemy.orm import relationship
 from model_state import Base
 
 
@@ -28,5 +27,3 @@ class City(Base):
         ForeignKey("states.id"),
         nullable=False
     )
-
-    state = relationship("State", back_populates="cities")
